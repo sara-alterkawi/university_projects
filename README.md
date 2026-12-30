@@ -8,10 +8,10 @@ These have their own repositories:
 
 | Project | What it is | Language |
 |---|---|---|
-| [rtmk-realtime-kernel](https://github.com/sara-alterkawi/rtmk-realtime-kernel) | Real-time microkernel for Arduino Due | C |
-| [robotic-letter-collector](https://github.com/sara-alterkawi/robotic-letter-collector) | Web app that sends letter orders to a robot | Python, Django |
-| [smart-greenhouse](https://github.com/sara-alterkawi/smart-greenhouse) | Temperature and light control for a greenhouse | C |
-| [sokoban-java](https://github.com/sara-alterkawi/sokoban-java) | Sokoban puzzle game | Java |
+| [rtmk_realtime_kernel](https://github.com/sara-alterkawi/rtmk_realtime_kernel) | Real-time microkernel for Arduino Due | C |
+| [robotic_letter_collector](https://github.com/sara-alterkawi/robotic_letter_collector) | Web app that sends letter orders to a robot | Python, Django |
+| [smart_greenhouse](https://github.com/sara-alterkawi/smart_greenhouse) | Temperature and light control for a greenhouse | C |
+| [sokoban_java](https://github.com/sara-alterkawi/sokoban_java) | Sokoban puzzle game | Java |
 
 ## 📚 Smaller projects
 
